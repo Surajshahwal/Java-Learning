@@ -1,0 +1,17 @@
+package com.amazon.constra;
+
+public class AccountInfo {
+	double amount;
+	String name;
+	String phone;
+	long accNo;
+
+	public AccountInfo(double amount, String name, String phone, long accNo) {
+		super();
+		this.amount = amount;
+		this.name = name;
+		this.phone = phone;
+		this.accNo = accNo;
+	}
+
+}

@@ -1,0 +1,8 @@
+package com.amazon.constra1;
+
+public class ElectraticProduct extends Product {
+	public ElectraticProduct(String name, int price, String pId) {
+		super(name, price, pId);
+	}
+
+}

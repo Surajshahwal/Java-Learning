@@ -1,0 +1,9 @@
+package com.amazon.constra;
+
+public class Transaction {
+	private Long transactionId;
+	private Double amount;
+	private String type;
+	private String status;
+
+}

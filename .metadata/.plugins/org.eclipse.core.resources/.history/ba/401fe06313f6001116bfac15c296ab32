@@ -1,0 +1,11 @@
+package com.amazon.constra1;
+
+public class ElectraticProduct extends Product {
+	String warranty;
+
+	public ElectraticProduct(String name, int price, String pId, String Warranty) {
+		super(name, price, pId);
+		this.warranty = warranty;
+	}
+
+}

@@ -1,0 +1,10 @@
+package com.amazon.constra;
+
+public class Driver1 {
+	public static void main(String[] args) {
+		Product p = new Product(p.productName, p.price, p.description, p.quantity);
+		System.out.println();
+
+	}
+
+}

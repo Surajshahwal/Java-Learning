@@ -1,0 +1,18 @@
+package com.amazon.constra;
+
+public class User {
+	String uId;
+	String name;
+	String mobile;
+
+	public User(String _uId, String _name, String _mobile) {
+		this.uId = _uId;
+		this.mobile = _mobile;
+		this.name = _name;
+
+	}
+
+	public User() {
+		System.out.println("User without pramter.......");
+	}
+}

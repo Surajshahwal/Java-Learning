@@ -1,0 +1,21 @@
+package com.amazon.constra1;
+
+public class Product {
+
+	int productId;
+	String productName;
+	double price;
+
+	public Product() {
+		this(101, "Laptop", 55000.00);
+		System.out.println("Default Constractor::");
+	}
+
+	public Product(int productId, String productName, double price) {
+
+		this.productId = productId;
+		this.productName = productName;
+		this.price = price;
+	}
+
+}

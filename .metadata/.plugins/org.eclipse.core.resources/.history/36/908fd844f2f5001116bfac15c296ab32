@@ -1,0 +1,9 @@
+package com.amazon.constra;
+
+public class Driverc {
+	public static void main(String[] args) {
+		User u = new User();
+
+	}
+
+}

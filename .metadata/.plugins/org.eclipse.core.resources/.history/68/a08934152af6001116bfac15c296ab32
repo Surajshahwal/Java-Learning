@@ -1,0 +1,16 @@
+package com.amazon.control.flow;
+
+public class Booking {
+	public String doBooking(String from, String to, int noOfPax) {
+		String pnr = null;
+		if (noOfPax > 6) { // if true only then below code executed
+			System.err.println("As per IRCTC Policy only 6 pax allowed per PNR..");
+
+		} else {
+
+		}
+		return pnr;
+
+	}
+
+}

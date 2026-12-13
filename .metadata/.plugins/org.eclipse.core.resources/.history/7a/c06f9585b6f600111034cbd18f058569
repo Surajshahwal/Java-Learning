@@ -1,0 +1,20 @@
+package com.amazon.scanner;
+
+import java.util.Scanner;
+
+public class Driver {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int luckyNumber = 13;
+		int userEnterd = 0;
+		while (luckyNumber != userEnterd) {
+			System.out.println("Please enter your lucky number :");
+			userEnterd = sc.nextInt();
+			if (luckyNumber == userEnterd) {
+				System.out.println("Congrtulation you won!!");
+			} else {
+				System.out.println("ivalid enter pleae try again!");
+			}
+		}
+	}
+}

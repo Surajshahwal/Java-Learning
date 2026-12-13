@@ -1,0 +1,23 @@
+package com.treeset;
+
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+
+public class Deom1 {
+	public static void main(String[] args) {
+		HashSet<String> set = new HashSet<String>();
+		set.add("xyz");
+		System.out.println(set);
+
+		Map<String, String> map = new HashMap<String, String>();
+		map.put("KA", "BLR");
+		map.put("TN", "CH");
+		map.put("TS", "HYD");
+		map.put("AP", "VPT");
+		map.put("GJ", "Gandhinagar");
+		map.put("PB", "CG");
+		map.put("HR", "CG");
+		System.out.println(map);
+	}
+}

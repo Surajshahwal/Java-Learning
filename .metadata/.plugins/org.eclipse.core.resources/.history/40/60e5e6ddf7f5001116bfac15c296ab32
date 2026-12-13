@@ -1,0 +1,25 @@
+package com.amazon.constra;
+
+public class Demo {
+	String name;
+	String id;
+
+	public Demo(String name, String id) {
+
+		this.id = id;
+		super();
+		this.name = name;
+
+	}
+
+	public void display() {
+		System.out.println(id);
+	}
+
+	public static void main(String[] args) {
+		System.out.println("main method start .....");
+		Demo d = new Demo("suraj", "435l");
+		System.out.println("main method end .....");
+
+	}
+}

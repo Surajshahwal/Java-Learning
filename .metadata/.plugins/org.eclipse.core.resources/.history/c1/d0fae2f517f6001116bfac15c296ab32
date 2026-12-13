@@ -1,0 +1,15 @@
+package com.amazon.constra1;
+
+public class Product {
+	String name;
+	int price;
+	String pId;
+
+	public Product(String name, int price, String pId) {
+		super();
+		this.name = name;
+		this.price = price;
+		this.pId = pId;
+	}
+
+}

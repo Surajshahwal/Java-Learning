@@ -1,0 +1,12 @@
+package com.amazon.constra1.supe;
+
+public class ElectronicProduct extends Product {
+
+	int warrenty;
+
+	public ElectronicProduct(int productId, String productName, double price) {
+		super(productId, productName, price);
+
+	}
+
+}

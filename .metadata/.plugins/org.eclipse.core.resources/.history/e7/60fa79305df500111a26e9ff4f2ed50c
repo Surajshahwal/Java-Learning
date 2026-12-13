@@ -1,0 +1,9 @@
+package com.amazon.constra;
+
+public class Payment {
+	private Long paymentId;
+	private Double amount;
+	private String paymentMode;
+	private String status;
+
+}

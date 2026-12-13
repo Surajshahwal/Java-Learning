@@ -1,0 +1,12 @@
+package com.amazon.scanner;
+
+import java.util.List;
+
+public class Driver {
+	public static void main(String[] args) {
+		String[] list = { "Madhya Pradesh", "Maharashtra", "Rajasthan", "Uttar Pradesh", "Gujarat", "Karnataka",
+				"Kerala", "Tamil Nadu", "Andhra Pradesh", "Telangana", "Bihar", "Jharkhand", "Chhattisgarh",
+				"West Bengal", "Odisha", "Punjab", "Haryana", "Himachal Pradesh", "Assam", "Goa" };
+
+	}
+}

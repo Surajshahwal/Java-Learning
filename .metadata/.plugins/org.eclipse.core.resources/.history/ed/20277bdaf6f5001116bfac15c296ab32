@@ -1,0 +1,17 @@
+package com.amazon.constra;
+
+public class Demo {
+	String name;
+	String id;
+
+	public Demo(String name, String id) {
+		this.id = id;
+		this.name = name;
+
+	}
+
+	public static void main(String[] args) {
+		Demo d = new Demo("suraj", "435l");
+
+	}
+}

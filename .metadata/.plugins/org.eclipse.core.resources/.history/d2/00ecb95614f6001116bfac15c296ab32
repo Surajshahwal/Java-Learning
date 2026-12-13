@@ -1,0 +1,9 @@
+package com.amazon.constra1;
+
+public class Driver1 {
+	public static void main(String[] args) {
+		ElectraticProduct e = new ElectraticProduct("Iphone", 180000, "jsd78", "2");
+		System.out.println(e.name + ", " + e.pId + ", " + e.price + " , " + e.warranty);
+
+	}
+}

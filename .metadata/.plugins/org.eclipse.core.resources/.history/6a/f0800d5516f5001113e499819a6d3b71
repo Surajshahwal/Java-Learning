@@ -1,0 +1,7 @@
+package com.treeset;
+
+public class Deom1 {
+public static void main(String[] args) {
+	System.out.println("ksdh");
+}
+}

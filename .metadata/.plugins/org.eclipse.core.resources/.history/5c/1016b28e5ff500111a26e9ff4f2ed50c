@@ -1,0 +1,26 @@
+package com.amazon.constra;
+
+public class Transaction {
+	private Long transactionId;
+	private Double amount;
+	private String type;
+	private String status;
+
+	public Transaction(long tId, double amt) {
+		this.transactionId = tId;
+		this.amount = amt;
+		this.status = "INITIATED";
+
+	}
+
+	public Transaction(Long transactionId, Double amount, String type) {
+		this(transactionId, amount);
+		this.type = type;
+	}
+
+	public static void main(String[] args) {
+		Transaction t = new Transaction(156464l, 46874.00, "Withdrawal");
+		System.out.println(t.transactionId + " " + t.amount + " " + t.type + " " + t.status);
+	}
+
+}

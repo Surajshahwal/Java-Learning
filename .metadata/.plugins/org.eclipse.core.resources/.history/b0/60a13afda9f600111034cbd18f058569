@@ -1,0 +1,10 @@
+package com.amazon.control.flow.arrayandloop;
+
+public class Driver {
+	SbiBank b1 = new SbiBank("raj", 2500.00, "9301412394");
+	SbiBank b2 = new SbiBank("ankush", 200.00, "8224926283");
+	SbiBank b3 = new SbiBank("john", 500.00, "5456412245");
+	SbiBank b4 = new SbiBank("zeesa", 5000.00, "4452123422");
+	SbiBank b5 = new SbiBank("aj hoge", 1500.00, "85256546212");
+
+}

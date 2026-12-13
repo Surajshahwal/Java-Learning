@@ -1,0 +1,19 @@
+package com.amazon.control.flow;
+
+public class MakeMyTrip {
+	public void tripDisc(String src, String dest, int fare) {
+		double desc = 0.0;
+
+		if (fare <= 5000) {
+			System.out.println("no Discount Applied....");
+		} else if (fare >= 5000 && fare <= 10000) {
+			desc = fare * 0.10;
+			System.out.println("10% of total fare as descount :: " + desc);
+		} else if (fare > 10000) {
+			desc = fare * 0.15;
+			System.out.println("15% descount :: " + desc);
+		}
+
+	}
+
+}

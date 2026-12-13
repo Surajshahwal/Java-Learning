@@ -1,0 +1,5 @@
+package com.amazon.constra1;
+
+public class SighUp {
+	User u = new User();
+}

@@ -1,0 +1,8 @@
+package com.amazon.constra1.supe;
+
+public class Product {
+	int productId;
+	String productName;
+	double price;
+
+}

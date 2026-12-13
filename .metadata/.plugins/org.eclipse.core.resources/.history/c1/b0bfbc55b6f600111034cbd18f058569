@@ -1,0 +1,37 @@
+package com.amazon.scanner;
+
+import java.util.Scanner;
+
+public class Driver {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);// creating connection with console
+		System.out.println("Enter your name :");
+		String name = null;
+		if (sc.hasNextLine()) {
+			name = sc.nextLine();
+		} else {
+			System.err.println("Please enter name in right formate");
+		}
+		// Readig string inpuit
+		System.out.println("Please enter your price : ");
+		int price = 0;// reading int ---> this will leave in line char n
+		if (sc.hasNextInt()) {
+			price = sc.nextInt();
+		} else {
+			System.err.println("Please enter price in right formate!");
+		}
+		sc.nextLine();// custom to extra char
+		System.out.println("Pleade enter your address : ");
+		String address = null;
+		if (sc.hasNextLine()) {
+			name = sc.nextLine();
+		} else {
+			System.err.println("Please enter Address in right formate");
+		}
+		System.out.println("name : " + name);
+		System.out.println("price : " + price);
+		System.out.println("Address : " + address);
+		sc.close();// close the connection
+	}
+
+}
