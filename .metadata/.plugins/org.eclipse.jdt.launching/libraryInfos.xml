@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <libraryInfos>
+<<<<<<< HEAD
     <libraryInfo home="C:\Users\hi\Downloads\eclipse-jee-2026-12-RC1-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261124-1128" version="25.0.5.1">
         <bootpath>
             <entry path="null"/>
@@ -11,6 +12,8 @@
             <entry path="null"/>
         </endorsedDirs>
     </libraryInfo>
+=======
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3
     <libraryInfo home="C:\Program Files\Java\jre1.8.0_202" version="1.8.0_202">
         <bootpath>
             <entry path="C:\Program Files\Java\jre1.8.0_202\lib\resources.jar"/>
@@ -49,5 +52,20 @@
             <entry path="C:\Program Files\Java\jdk1.8.0_202\jre\lib\endorsed"/>
         </endorsedDirs>
     </libraryInfo>
+<<<<<<< HEAD
     <libraryInfo home="C:\Users\hi\Downloads\eclipse-jee-2026-12-RC1-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261124-1128\jre" version="25.0.5.1"/>
+=======
+    <libraryInfo home="C:\Users\hi\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261124-1128\jre" version="25.0.5.1"/>
+    <libraryInfo home="C:\Users\hi\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261124-1128" version="25.0.5.1">
+        <bootpath>
+            <entry path="null"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="null"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="null"/>
+        </endorsedDirs>
+    </libraryInfo>
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3
 </libraryInfos>

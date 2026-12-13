@@ -1,0 +1,66 @@
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Flipkart Home</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f1f3f6;
+}
+.header {
+    background: #2874f0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.container {
+    background: white;
+    width: 70%;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+h2 {
+    color: #2874f0;
+}
+button {
+    padding: 12px 30px;
+    background: #fb641b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Flipkart</h1>
+    <p>India's Shopping Destination</p>
+</div>
+
+<div class="container">
+
+    <h2>Welcome to Flipkart!</h2>
+
+    <h3>Hello, ${user.fullName}</h3>
+
+    <p>You have successfully logged in.</p>
+
+    <button onclick="window.location.href='${pageContext.request.contextPath}/login'">
+        Back to Login
+    </button>
+
+</div>
+
+</body>
+</html>

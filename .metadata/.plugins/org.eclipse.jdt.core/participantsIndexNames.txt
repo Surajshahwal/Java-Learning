@@ -1,0 +1,21 @@
+INDEX VERSION 1.134
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2236224830.index
+\TrainTicket\src\main\resources
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2672838274.index
+\Flipkart\src\main\resources
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3358329516.index
+\SpringCoreProject\src\main\resources
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3311324279.index
+\rapido-book\src\main\resources
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2586068352.index
+\Rapido-booking\src\main\resources
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4073125931.index
+\Rapido-booking\src\main\java
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3700210028.index
+\Ecommerce-OrderApplication\src\main\java
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1554080294.index
+\Ecommerce-OrderApplication\src\main\java
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2765482720.index
+\Flipkart\src\main\java
+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\39632668.index
+\Ecommerce-OrderApplication\src\main\resources

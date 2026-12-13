@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ecommerce Order Application</title>
+</head>
+<body>
+
+    <h1>Welcome to Ecommerce Order Application</h1>
+
+    <h3>Manage Your Orders Easily</h3>
+
+    <a href="placeOrder">
+        <button>Place New Order</button>
+    </a>
+
+    <br><br>
+
+    <a href="trackOrder">
+        <button>Track Your Order</button>
+    </a>
+
+</body>
+</html>

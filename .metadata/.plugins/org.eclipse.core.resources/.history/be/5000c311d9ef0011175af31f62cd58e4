@@ -1,0 +1,42 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Place Your Order</title>
+</head>
+<body>
+
+    <h2>Place Your Order</h2>
+
+    <form action="placeOrder" method="post">
+
+        <label>Customer Name:</label>
+        <input type="text" name="customerName" required>
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobileNumber"
+               pattern="[0-9]{10}" maxlength="10" required>
+        <br><br>
+
+        <label>Product Name:</label>
+        <input type="text" name="productName" required>
+        <br><br>
+
+        <label>Product Quantity:</label>
+        <input type="number" name="quantity" min="1" required>
+        <br><br>
+
+        <label>Delivery Address:</label>
+        <textarea name="deliveryAddress" rows="4" required></textarea>
+        <br><br>
+
+        <button type="submit">Place Order</button>
+
+    </form>
+
+</body>
+</html>

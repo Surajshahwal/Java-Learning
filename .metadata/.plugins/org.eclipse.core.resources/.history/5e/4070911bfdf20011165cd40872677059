@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flipkart Registration</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form action="register" method="post">
+
+        Full Name:
+        <input type="text" name="fullName" required>
+        <br><br>
+
+        Mobile Number:
+        <input type="tel" name="phno" required>
+        <br><br>
+
+        Email Address:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Password:
+        <input type="password" name="pwd" required>
+        <br><br>
+
+        Confirm Password:
+        <input type="password" name="confirmPwd" required>
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        Address:
+        <textarea name="address" required></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>

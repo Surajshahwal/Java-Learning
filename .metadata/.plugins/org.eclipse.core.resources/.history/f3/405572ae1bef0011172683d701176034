@@ -1,0 +1,5 @@
+package com.rapido.repo;
+
+public class BookingRepository {
+
+}

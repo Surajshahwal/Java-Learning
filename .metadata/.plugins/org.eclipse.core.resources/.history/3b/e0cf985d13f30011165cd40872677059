@@ -1,0 +1,24 @@
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" isELIgnored="false" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Flipkart Home</title>
+</head>
+<body>
+
+    <h2>Welcome to Flipkart!</h2>
+
+    <h3>Hello, ${user.fullName}</h3>
+
+    <p>You have successfully logged in.</p>
+
+    <a href="${pageContext.request.contextPath}/login">
+        Logout
+    </a>
+
+</body>
+</html>

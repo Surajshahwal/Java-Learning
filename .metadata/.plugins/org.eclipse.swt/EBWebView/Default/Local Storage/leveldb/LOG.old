@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 2026/12/13-10:34:18.092 40c0 Reusing MANIFEST D:\Aug2026-Kodewala\workspace1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
 2026/12/13-10:34:18.094 40c0 Recovering log #3
 2026/12/13-10:34:18.097 40c0 Reusing old log D:\Aug2026-Kodewala\workspace1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+=======
+2026/12/09-13:05:17.041 3ab0 Reusing MANIFEST D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/09-13:05:17.078 3ab0 Recovering log #3
+2026/12/09-13:05:17.083 3ab0 Reusing old log D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3

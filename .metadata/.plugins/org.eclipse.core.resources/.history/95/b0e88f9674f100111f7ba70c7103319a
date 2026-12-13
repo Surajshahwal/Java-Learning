@@ -1,0 +1,20 @@
+package com.google;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import com.google.config.EmpConfig;
+
+/**
+ * Hello world!
+ *
+ */
+public class App {
+	public static void main(String[] args) {
+		ApplicationContext context = new ClassPathXmlApplicationContext();
+
+		Employee emp = (Employee) context.getBean("emp");
+		String result = emp.toString();
+		System.out.println(result);
+	}
+}

@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 {"sts":[{"expiry":1828669786.481424,"host":"Bb6CfwBW9xa4G2DyhI27lujzIm9QMX4njeP0qgg7n+Y=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1797133786.481434},{"expiry":1828692139.141604,"host":"5AUdaPrjbZpycMJSfvB4F6jmmAfkjR133lCOp+js4+E=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1797156139.141615},{"expiry":1828443091.154624,"host":"6Rxq1ifSWlOJhzOYYdWRhfgKRZ4jrGi2e5lJ0HKREHQ=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1796907091.154632}],"version":2}
+=======
+{"sts":[{"expiry":1828343817.778774,"host":"Bb6CfwBW9xa4G2DyhI27lujzIm9QMX4njeP0qgg7n+Y=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1796807817.778784},{"expiry":1828343820.41607,"host":"5AUdaPrjbZpycMJSfvB4F6jmmAfkjR133lCOp+js4+E=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1796807820.416077},{"expiry":1827767994.72871,"host":"6Rxq1ifSWlOJhzOYYdWRhfgKRZ4jrGi2e5lJ0HKREHQ=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1796231994.728713}],"version":2}
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3

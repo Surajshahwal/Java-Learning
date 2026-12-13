@@ -1,14 +1,31 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+<<<<<<< HEAD
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
         <listEntry value="/Sample/src/com/amazon/constra/Driver.java"/>
+=======
+    <booleanAttribute key="org.eclipse.debug.core.ATTR_FORCE_SYSTEM_CONSOLE_ENCODING" value="false"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/SpringCore1/src/main/java/in/suraj/app/Driver.java"/>
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3
     </listAttribute>
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
         <listEntry value="1"/>
     </listAttribute>
+<<<<<<< HEAD
     <stringAttribute key="org.eclipse.debug.core.terminate.timestamp" value="1796914223905"/>
     <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
     <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="com.amazon.constra.Driver"/>
     <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value=""/>
     <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Sample"/>
+=======
+    <stringAttribute key="org.eclipse.debug.core.terminate.timestamp" value="1796557166241"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_ATTR_USE_ARGFILE" value="false"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_SHOW_CODEDETAILS_IN_EXCEPTION_MESSAGES" value="true"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_USE_CLASSPATH_ONLY_JAR" value="false"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="in.suraj.app.Driver"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="SpringCore1"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="SpringCore1"/>
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3
 </launchConfiguration>

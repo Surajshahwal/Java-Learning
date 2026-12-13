@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 2026/12/13-10:34:18.002 3098 Reusing MANIFEST D:\Aug2026-Kodewala\workspace1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
 2026/12/13-10:34:18.002 3098 Recovering log #3
 2026/12/13-10:34:18.002 3098 Reusing old log D:\Aug2026-Kodewala\workspace1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+=======
+2026/12/09-13:05:16.371 3a1c Reusing MANIFEST D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
+2026/12/09-13:05:16.372 3a1c Recovering log #3
+2026/12/09-13:05:16.373 3a1c Reusing old log D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+>>>>>>> 3f6b91250a3295a4c909d3d96c9319e4ec8d7da3

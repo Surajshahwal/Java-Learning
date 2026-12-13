@@ -1,0 +1,54 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Track Your Order</title>
+</head>
+<body>
+
+    <h2>Track Your Order</h2>
+
+    <form action="trackOrder" method="post">
+
+        Enter Order ID:
+
+        <input type="number" name="orderId" min="1" required>
+
+        <button type="submit">Search</button>
+
+    </form>
+
+    <h3 style="color:red">${message}</h3>
+
+    <%-- Display details when order is found --%>
+
+    <c:if test="${not empty order}">
+
+        <h2>Order Details</h2>
+
+        Order ID: ${order.orderId}<br><br>
+
+        Customer Name: ${order.customerName}<br><br>
+
+        Mobile Number: ${order.mobileNumber}<br><br>
+
+        Product Name: ${order.productName}<br><br>
+
+        Quantity: ${order.quantity}<br><br>
+
+        Delivery Address: ${order.deliveryAddress}<br><br>
+
+        Order Date: ${order.orderDate}<br><br>
+
+        <h3>Current Status: ${order.orderStatus}</h3>
+
+    </c:if>
+
+    <br>
+    <a href="placeOrder">Place New Order</a>
+
+</body>
+</html>

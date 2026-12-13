@@ -1,0 +1,70 @@
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>OTP Verification</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f1f3f6;
+}
+.container {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+}
+h2 {
+    text-align: center;
+    color: #2874f0;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: #fb641b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Verify OTP</h2>
+
+<p>OTP verification for: ${email}</p>
+
+<p class="error">${error}</p>
+
+<form action="${pageContext.request.contextPath}/verifyotp"
+      method="post">
+
+    <input type="hidden" name="email" value="${email}">
+
+    Enter OTP:
+    <input type="text" name="otp" required>
+
+    <button type="submit">Verify OTP</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

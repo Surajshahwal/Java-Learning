@@ -1,0 +1,12 @@
+# MySQL Database Configuration
+jdbc.driver=com.mysql.cj.jdbc.Driver
+jdbc.url=jdbc:mysql://localhost:3306/ecommerce_db
+jdbc.username=root
+jdbc.password=Suraj@123
+
+
+# Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=create
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
