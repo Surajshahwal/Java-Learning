@@ -1,0 +1,97 @@
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Flipkart Registration</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f1f3f6;
+}
+.container {
+    width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+}
+h2 {
+    text-align: center;
+    color: #2874f0;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: #fb641b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.error { color: red; }
+.success { color: green; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Create Account</h2>
+
+<p class="error">${error}</p>
+<p class="success">${msg}</p>
+
+<form action="${pageContext.request.contextPath}/register"
+      method="post">
+
+    Full Name:
+    <input type="text" name="fullName" required>
+
+    Mobile Number:
+    <input type="tel" name="phno" required>
+
+    Email Address:
+    <input type="email" name="email" required>
+
+    Password:
+    <input type="password" name="pwd" required>
+
+    Confirm Password:
+    <input type="password" name="confirmPwd" required>
+
+    Gender:
+    <br>
+    <input type="radio" name="gender" value="Male"
+           style="width:auto" required> Male
+
+    <input type="radio" name="gender" value="Female"
+           style="width:auto"> Female
+
+    <br><br>
+
+    Address:
+    <textarea name="address" required></textarea>
+
+    <button type="submit">Register</button>
+
+</form>
+
+<p>Already have an account?
+<a href="${pageContext.request.contextPath}/login">Login</a>
+</p>
+
+</div>
+</body>
+</html>

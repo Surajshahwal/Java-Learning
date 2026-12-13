@@ -1,0 +1,58 @@
+package com.ecom.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+import com.ecom.request.OrderRequest;
+import com.ecom.response.OrderResponse;
+import com.ecom.service.OrderService;
+
+@Controller
+
+public class OrderController {
+	@Autowired
+	private OrderService orderService;
+
+	// Open Place Order Page
+	@GetMapping("/placeOrder")
+	public String showPlaceOrder() {
+		return "placeOrder";
+
+	}
+
+	// save Customer Order
+	@PostMapping("/placeOrder")
+	public String placeOrder(@ModelAttribute OrderRequest orderRequest, Model model) {
+
+		Integer orderId = orderService.placeOrder(orderRequest);
+		model.addAttribute("orderId", orderId);
+		   return "orderSuccess";
+	}
+
+	// Track OrderPage
+	@GetMapping("/trackOrder")
+	public String showTrackOrder() {
+		  return "trackOrder";
+	}
+
+	// search order By Id
+	@PostMapping("/trackOrder")
+	public String trackOrder(@RequestParam Integer orderId, Model model) {
+		OrderResponse response = orderService.getOrderById(orderId);
+		
+		if (response!=null) {
+			model.addAttribute("order", response);
+		}else {
+			 model.addAttribute("message", "Order ID not found.");
+		}
+		  return "trackOrder";
+
+	}
+
+}

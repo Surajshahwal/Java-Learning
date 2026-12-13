@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+D:\WorkSpace-June2026\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1830042700.index
+465032250.index
+3908143662.index
+3746952680.index
+338914448.index
+1400485962.index

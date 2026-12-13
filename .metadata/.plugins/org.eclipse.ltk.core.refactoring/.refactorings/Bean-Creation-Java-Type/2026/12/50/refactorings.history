@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.google.Bean_Creation_Java_Type&apos; to &apos;com.google&apos;&#x0D;&#x0A;- Original project: &apos;Bean-Creation-Java-Type&apos;&#x0D;&#x0A;- Original element: &apos;Bean-Creation-Java-Type/src/main/java/com.google.Bean_Creation_Java_Type&apos;&#x0D;&#x0A;- Renamed element: &apos;Bean-Creation-Java-Type/src/main/java/com.google&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.google.Bean_Creation_Java_Type&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.google.Bean_Creation_Java_Type" name="com.google" qualified="false" references="true" stamp="1796561188274" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,20 @@
+<html>
+<body>
+	<h2>Registration Form</h2>
+
+
+	<form action="" method="post">
+
+		Full Name : <input type="text" name="fullName"><br>
+		Mobile Number : <input type="text" name="fullName"><br>
+		Email Address : <input type="text" name="fullName"><br>
+		Password : <input type="text" name="fullName"><br>
+		Confirm Password : <input type="text" name="fullName"><br>
+		Gender : <input type="text" name="fullName"><br> 
+		Address : <input type="text" name="fullName"><br>
+		 <input type="submit" value="Register button"><br>
+
+
+	</form>
+</body>
+</html>

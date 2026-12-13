@@ -1,0 +1,36 @@
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Forgot Password</title>
+</head>
+<body>
+
+    <h2>Forgot Password</h2>
+
+    <p style="color:red;"><%= request.getAttribute("error") != null
+        ? request.getAttribute("error") : "" %></p>
+
+    <form action="<%= request.getContextPath() %>/forgetpwd"
+          method="post">
+
+        Email Address:
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <input type="submit" value="Send OTP">
+
+    </form>
+
+    <br>
+
+    <a href="<%= request.getContextPath() %>/login">
+        Back to Login
+    </a>
+
+</body>
+</html>

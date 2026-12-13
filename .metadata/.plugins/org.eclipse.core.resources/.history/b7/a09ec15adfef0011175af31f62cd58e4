@@ -1,0 +1,54 @@
+
+<%@ page language="java"
+    contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"
+    isELIgnored="false" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Track Your Order</title>
+</head>
+<body>
+
+    <h2>Track Your Order</h2>
+
+    <form action="${pageContext.request.contextPath}/trackOrder" method="post">
+
+        <label>Enter Order ID:</label>
+
+        <input type="number" name="orderId" min="1" required>
+
+        <button type="submit">Search</button>
+
+    </form>
+
+    <br>
+
+    <h3>${message}</h3>
+
+    <%-- Display Order Details --%>
+
+    <% if (request.getAttribute("order") != null) { %>
+
+        <h3>Order Details</h3>
+
+        <p>Order ID: ${order.orderId}</p>
+        <p>Customer Name: ${order.customerName}</p>
+        <p>Mobile Number: ${order.mobileNumber}</p>
+        <p>Product Name: ${order.productName}</p>
+        <p>Quantity: ${order.quantity}</p>
+        <p>Delivery Address: ${order.deliveryAddress}</p>
+        <p>Order Status: ${order.orderStatus}</p>
+
+    <% } %>
+
+    <br>
+
+    <a href="${pageContext.request.contextPath}/placeOrder">
+        Place New Order
+    </a>
+
+</body>
+</html>

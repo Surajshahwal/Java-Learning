@@ -1,0 +1,22 @@
+package com.ecom.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "USER_DTLS")
+public class User {
+	private int userId;
+
+	private String fullName;
+
+	private String phno;
+
+	private String email;
+
+	private String pwd;
+
+	private String gender;
+
+	private String address;
+}

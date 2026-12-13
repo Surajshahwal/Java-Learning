@@ -1,0 +1,29 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" isELIgnored="false" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Verify OTP</title>
+</head>
+<body>
+
+    <h2>Verify Your Email</h2>
+
+    <p>${msg}</p>
+    <p style="color:red;">${error}</p>
+
+    <form action="<%= request.getContextPath() %>/verifyotp" method="post">
+
+        <input type="hidden" name="email" value="${email}">
+
+        <label>Enter OTP:</label>
+        <input type="text" name="otp" maxlength="6" required>
+
+        <button type="submit">Verify OTP</button>
+
+    </form>
+
+</body>
+</html>
